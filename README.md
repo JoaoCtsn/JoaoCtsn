@@ -172,35 +172,17 @@ joaoctsn@studio-os:~# _
   <img src="https://streak-stats.demolab.com?user=JoaoCtsn&locale=pt_BR&background=F6F3EC&border=A8C2B0&stroke=D6DFD8&ring=5E8B7E&fire=C97B5D&currStreakNum=2D4F43&sideNums=2D4F43&currStreakLabel=5E8B7E&sideLabels=5E8B7E&dates=6E7F78&border_radius=12" alt="GitHub Streak de JoaoCtsn" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoCtsn&bg_color=F6F3EC&color=2D4F43&line=5E8B7E&point=C97B5D&area=true&area_color=A8C2B0&title_color=2D4F43&radius=12&custom_title=JoaoCtsn%20%E2%80%A2%20Fluxo%20de%20Contribui%C3%A7%C3%B5es" alt="Activity Graph de JoaoCtsn" />
-</p>
-
 <br/>
 
 ---
 
 ### `Conquistas` 
 
-<p align="center">
-  <a href="https://github.com/JoaoCtsn">
-    <img src="https://github-profile-trophy.vercel.app/?username=JoaoCtsn&theme=flat&no-bg=true&margin-w=12&margin-h=12&column=6" alt="GitHub Trophies de JoaoCtsn" />
-  </a>
-</p>
-
 <br/>
 
 ---
 
 ### `Fluxo de Contribuições`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoCtsn/JoaoCtsn/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JoaoCtsn/JoaoCtsn/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake Contribution Animation" src="https://raw.githubusercontent.com/JoaoCtsn/JoaoCtsn/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
-</p>
 
 <br/>
 
@@ -212,14 +194,11 @@ joaoctsn@studio-os:~# _
   <a href="https://github.com/JoaoCtsn" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-2D4F43?style=for-the-badge&logo=github&logoColor=F6F3EC" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/JoaoCtsn" target="_blank">
+  <a href="[https://www.linkedin.com/in/jo%C3%A3o-gabriel-costa-do-nascimento-366998409/]" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-5E8B7E?style=for-the-badge&logo=linkedin&logoColor=F6F3EC" alt="LinkedIn" />
   </a>
-  <a href="https://www.behance.net/JoaoCtsn" target="_blank">
-    <img src="https://img.shields.io/badge/Behance-C97B5D?style=for-the-badge&logo=behance&logoColor=F6F3EC" alt="Behance" />
-  </a>
-  <a href="[https://www.instagram.com/JoaoCtsn](https://www.instagram.com/jao.cts/)" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-D4A359?style=for-the-badge&logo=instagram&logoColor=2D4F43" alt="Instagram" />
+  <a href="[https://www.instagram.com/jao.cts/]" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-D4A359?style=for-the-badge&logo=instagram&logoColor=F6F3EC" alt="Instagram" />
   </a>
   <a href="mailto:enggabrielcstnascimento@gmai.com">
     <img src="https://img.shields.io/badge/E--mail-F6F3EC?style=for-the-badge&logo=gmail&logoColor=2D4F43" alt="Email" />
