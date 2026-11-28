@@ -72,7 +72,7 @@ Here are some ideas to get you started:
 
 ---
 
-### `// 02. CORE ARCHITECTURE` — Tech Stack
+### `Code Architecture`
 
 <p align="center">
   <img src="https://img.shields.io/badge/FRONT--END_%26_UI-2D4F43?style=for-the-badge&logo=react&logoColor=F6F3EC" alt="Front-End" />
@@ -90,11 +90,11 @@ Here are some ideas to get you started:
 
 ---
 
-### `// 03. WORKSTATION & TOOLING` — Ferramentas Utilizadas
+### `Ferramentas` 
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=figma,vscode,github,vercel,docker,linux,notion,ps,ai&theme=light&perline=9" alt="Workstation Tools" />
+    <img src="https://skillicons.dev/icons?i=figma,vscode,github,vercel,docker,notion&theme=light&perline=9" alt="Workstation Tools" />
   </a>
 </p>
 
