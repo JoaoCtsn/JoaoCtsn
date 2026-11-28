@@ -207,8 +207,9 @@ joaoctsn@studio-os:~# _
 
 <br/>
 
-<!-- RODAPÉ ELEGANTE -->
+
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2D4F43,55:5E8B7E,100:D4A359&height=115&section=footer&text=Feito%20com%20C%C3%B3digo%2C%20Design%20%26%20Caf%C3%A9%20%E2%98%95&fontSize=19&fontColor=F6F3EC&fontAlignY=66&desc=JoaoCtsn%20%E2%80%A2%20STUDIO.OS&descSize=12&descAlignY=85" 
+  <img width="4128" height="1024" alt="Gemini_Generated_Image_yqlmf0yqlmf0yqlm" src="https://github.com/user-attachments/assets/6afed4dd-2d9a-46af-844f-18e8da80b6ee" />
+
 </p>
 
