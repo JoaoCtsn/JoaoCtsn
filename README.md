@@ -161,7 +161,7 @@ joaoctsn@studio-os:~# _
 
 ---
 
-### `// 06. LIVE TELEMETRY` — Métricas do GitHub
+### `Métricas do GitHub` 
 
 <p align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=JoaoCtsn&show_icons=true&locale=pt-br&bg_color=F6F3EC&title_color=2D4F43&text_color=3E544C&icon_color=C97B5D&ring_color=5E8B7E&border_color=A8C2B0&border_radius=12" alt="GitHub Stats de JoaoCtsn" />
@@ -180,7 +180,7 @@ joaoctsn@studio-os:~# _
 
 ---
 
-### `// 07. SYSTEM ACHIEVEMENTS` — Conquistas
+### `Conquistas` 
 
 <p align="center">
   <a href="https://github.com/JoaoCtsn">
@@ -192,7 +192,7 @@ joaoctsn@studio-os:~# _
 
 ---
 
-### `// 08. NEURAL MATRIX` — Fluxo de Contribuições
+### `Fluxo de Contribuições`
 
 <p align="center">
   <picture>
@@ -206,7 +206,7 @@ joaoctsn@studio-os:~# _
 
 ---
 
-### `// 09. COMM UPLINKS` — Conecte-se Comigo
+### `Conecte-se Comigo`
 
 <p align="center">
   <a href="https://github.com/JoaoCtsn" target="_blank">
@@ -218,10 +218,10 @@ joaoctsn@studio-os:~# _
   <a href="https://www.behance.net/JoaoCtsn" target="_blank">
     <img src="https://img.shields.io/badge/Behance-C97B5D?style=for-the-badge&logo=behance&logoColor=F6F3EC" alt="Behance" />
   </a>
-  <a href="https://www.instagram.com/JoaoCtsn" target="_blank">
+  <a href="[https://www.instagram.com/JoaoCtsn](https://www.instagram.com/jao.cts/)" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-D4A359?style=for-the-badge&logo=instagram&logoColor=2D4F43" alt="Instagram" />
   </a>
-  <a href="mailto:seuemail@exemplo.com">
+  <a href="mailto:enggabrielcstnascimento@gmai.com">
     <img src="https://img.shields.io/badge/E--mail-F6F3EC?style=for-the-badge&logo=gmail&logoColor=2D4F43" alt="Email" />
   </a>
 </p>
@@ -230,14 +230,6 @@ joaoctsn@studio-os:~# _
 
 <!-- RODAPÉ ELEGANTE -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2D4F43,55:5E8B7E,100:D4A359&height=115&section=footer&text=Feito%20com%20C%C3%B3digo%2C%20Design%20%26%20Caf%C3%A9%20%E2%98%95&fontSize=19&fontColor=F6F3EC&fontAlignY=66&desc=JoaoCtsn%20%E2%80%A2%20STUDIO.OS&descSize=12&descAlignY=85" alt="Footer JoaoCtsn" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2D4F43,55:5E8B7E,100:D4A359&height=115&section=footer&text=Feito%20com%20C%C3%B3digo%2C%20Design%20%26%20Caf%C3%A9%20%E2%98%95&fontSize=19&fontColor=F6F3EC&fontAlignY=66&desc=JoaoCtsn%20%E2%80%A2%20STUDIO.OS&descSize=12&descAlignY=85" 
 </p>
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
