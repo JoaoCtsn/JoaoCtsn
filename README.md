@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 
 ---
 
-### `// 01. STUDIO IDENTITY` — Sobre Mim
+### `Sobre Mim` 
 
 <table>
   <tr>
@@ -65,12 +65,6 @@ Here are some ideas to get you started:
         No meu dia a dia, misturo a lógica de sistemas inteligentes com o olhar criativo de estúdio — criando interfaces leves, responsivas e memoráveis.
       </p>
       <br/>
-      <p>
-        <img src="https://img.shields.io/badge/Design_Systems-F6F3EC?style=flat-square&logo=figma&logoColor=2D4F43&labelColor=2D4F43" alt="Design Systems" />
-        <img src="https://img.shields.io/badge/Front--End_Craft-F6F3EC?style=flat-square&logo=react&logoColor=5E8B7E&labelColor=5E8B7E" alt="Front-End Craft" />
-        <img src="https://img.shields.io/badge/Creative_Dev-F6F3EC?style=flat-square&logo=sparkles&logoColor=C97B5D&labelColor=C97B5D" alt="Creative Dev" />
-      </p>
-    </td>
   </tr>
 </table>
 
