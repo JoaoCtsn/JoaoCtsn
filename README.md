@@ -110,84 +110,27 @@ Here are some ideas to get you started:
 
 ---
 
-### `// 04. ACTIVE PROTOCOLS` — Projetos em Destaque
+### `Projetos`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4 align="left">🌿 01 · Projeto Studio UI</h4>
+      <h4 align="left">🌿 01 · FinEdu</h4>
       <p>
         <img src="https://img.shields.io/badge/STATUS-ATIVO-5E8B7E?style=flat-square&labelColor=2D4F43" alt="Ativo" />
         <img src="https://img.shields.io/badge/TYPE-DESIGN_SYSTEM-F6F3EC?style=flat-square&labelColor=C97B5D" alt="Design System" />
       </p>
       <p>
-        Biblioteca de componentes modernos focada em acessibilidade, micro-interações fluidas e paletas orgânicas.
+        O site com objetivo de ensinar eduação finaceira aqueles que precisam.
       </p>
       <p>
-        <code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Figma</code>
-      </p>
-      <p>
-        <a href="https://github.com/JoaoCtsn">
-          <img src="https://img.shields.io/badge/VER_REPOSIT%C3%93RIO-2D4F43?style=for-the-badge&logo=github&logoColor=F6F3EC" alt="Ver Repositório" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="left">☕ 02 · Café Focus App</h4>
-      <p>
-        <img src="https://img.shields.io/badge/STATUS-EM_EVOLU%C3%87%C3%83O-D4A359?style=flat-square&labelColor=2D4F43" alt="Em Evolução" />
-        <img src="https://img.shields.io/badge/TYPE-FULL--STACK-F6F3EC?style=flat-square&labelColor=5E8B7E" alt="Full-Stack" />
-      </p>
-      <p>
-        Aplicação minimalista de produtividade com timer Pomodoro, som ambiente de cafeteria e painel de metas.
-      </p>
-      <p>
-        <code>Next.js</code> · <code>Node.js</code> · <code>Prisma</code> · <code>PostgreSQL</code>
+        <code>Antigravity</code> · <code>Stitch google</code> · <code>Figma</code>
       </p>
       <p>
         <a href="https://github.com/JoaoCtsn">
           <img src="https://img.shields.io/badge/VER_REPOSIT%C3%93RIO-2D4F43?style=for-the-badge&logo=github&logoColor=F6F3EC" alt="Ver Repositório" />
         </a>
       </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="left">⚡ 03 · F.R.I.D.A.Y. Assistant</h4>
-      <p>
-        <img src="https://img.shields.io/badge/STATUS-PROT%C3%93TIPO-C97B5D?style=flat-square&labelColor=2D4F43" alt="Protótipo" />
-        <img src="https://img.shields.io/badge/TYPE-AI_WORKFLOW-F6F3EC?style=flat-square&labelColor=2D4F43" alt="AI Workflow" />
-      </p>
-      <p>
-        Painel inteligente para automação de tarefas criativas, organização de briefings e snippets de código.
-      </p>
-      <p>
-        <code>TypeScript</code> · <code>Python</code> · <code>APIs</code> · <code>UI HUD</code>
-      </p>
-      <p>
-        <a href="https://github.com/JoaoCtsn">
-          <img src="https://img.shields.io/badge/VER_REPOSIT%C3%93RIO-2D4F43?style=for-the-badge&logo=github&logoColor=F6F3EC" alt="Ver Repositório" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="left">🎨 04 · Portfolio Interativo</h4>
-      <p>
-        <img src="https://img.shields.io/badge/STATUS-CONCLU%C3%8DDO-5E8B7E?style=flat-square&labelColor=2D4F43" alt="Concluído" />
-        <img src="https://img.shields.io/badge/TYPE-CREATIVE_WEB-F6F3EC?style=flat-square&labelColor=D4A359" alt="Creative Web" />
-      </p>
-      <p>
-        Experiência editorial interativa apresentando estudos de caso de produto, UI Design e engenharia front-end.
-      </p>
-      <p>
-        <code>React</code> · <code>Motion</code> · <code>CSS Moderno</code> · <code>Vercel</code>
-      </p>
-      <p>
-        <a href="https://github.com/JoaoCtsn">
-          <img src="https://img.shields.io/badge/VER_REPOSIT%C3%93RIO-2D4F43?style=for-the-badge&logo=github&logoColor=F6F3EC" alt="Ver Repositório" />
-        </a>
-      </p>
-    </td>
   </tr>
 </table>
 
@@ -195,7 +138,7 @@ Here are some ideas to get you started:
 
 ---
 
-### `// 05. SYSTEM DIRECTIVES` — Objetivos Atuais
+### `Objetivos` 
 
 ~~~bash
 joaoctsn@studio-os:~# ./directives.sh --cycle=2026 --palette=sage-pastel
