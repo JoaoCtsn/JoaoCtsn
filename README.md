@@ -1,6 +1,3 @@
-[github_profile_readme_joaoctsn_studio_caf_hud.md](https://github.com/user-attachments/files/35534753/github_profile_readme_joaoctsn_studio_caf_hud.md)
-## Hi there 👋
-
 <!--
 **JoaoCtsn/JoaoCtsn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -11,8 +8,8 @@ Here are some ideas to get you started:
 <!-- ======================================================================= -->
 
 <p align="center">
-  <img src="./banner.jpg" alt="JoaoCtsn — Design Studio & Café Banner" width="100%" />
-</p>
+  [<img src="[./banner.jpg](https://github.com/JoaoCtsn/JoaoCtsn/issues/1#issue-6657044290)" alt="JoaoCtsn — Design Studio & Café Banner" width="100%" />
+</p>]
 
 <!-- STATUS BAR / SYSTEM INITIALIZATION -->
 <p align="center">
