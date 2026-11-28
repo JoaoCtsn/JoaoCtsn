@@ -8,8 +8,8 @@ Here are some ideas to get you started:
 <!-- ======================================================================= -->
 
 <p align="center">
-  [<img src="[./banner.jpg](https://github.com/JoaoCtsn/JoaoCtsn/issues/1#issue-6657044290)" alt="JoaoCtsn — Design Studio & Café Banner" width="100%" />
-</p>]
+  <img src="Banner.png" alt="JoaoCtsn — Design Studio & Café Banner" width="100%" />
+</p>
 
 <!-- STATUS BAR / SYSTEM INITIALIZATION -->
 <p align="center">
@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 <!-- TYPING ANIMATION -->
 <p align="center">
   <a href="https://github.com/JoaoCtsn">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=5E8B7E&center=true&vCenter=true&width=780&lines=%3E+Inicializando+ambiente+criativo+%E2%80%94+JoaoCtsn;%3E+F.R.I.D.A.Y.+Studio+HUD+%E2%80%A2+Modo+Design+%26+Engenharia;%3E+Transformando+caf%C3%A9%2C+c%C3%B3digo+e+design+em+experi%C3%AAncias;%3E+Bem-vindo(a)+ao+meu+espa%C3%A7o+no+GitHub+%E2%98%95" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=5E8B7E&center=true&vCenter=true&width=780&lines=%3E+Inicializando+ambiente+criativo+%E2%80%94+JoaoCtsn;%3E+Studio+HUD+%E2%80%A2+Modo+Design+%26+Engenharia;%3E+Transformando+caf%C3%A9%2C+c%C3%B3digo+e+design+em+experi%C3%AAncias;%3E+Bem-vindo(a)+ao+meu+espa%C3%A7o+no+GitHub+%E2%98%95" alt="Typing Animation" />
   </a>
 </p>
 
